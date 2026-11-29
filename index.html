@@ -11,7 +11,7 @@
 <meta property="og:description" content="PhD student – Computational neuroscience, astrophysics &amp; deep learning.">
 <meta property="og:url" content="https://nwaehner.github.io/">
 <meta property="og:image" content="https://nwaehner.github.io/photo.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Nicolas Waehner", "url": "https://nwaehner.github.io/", "image": "https://nwaehner.github.io/photo.jpg", "jobTitle": "PhD student", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Buenos Aires"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Buenos Aires"}, "knowsAbout": ["Computational neuroscience", "Astrophysics", "Deep learning", "Simulation-based inference", "Interpretability", "AI safety"], "sameAs": ["https://github.com/nwaehner", "https://www.linkedin.com/in/nicolaswaehner/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Nicolas Waehner", "url": "https://nwaehner.github.io/", "image": "https://nwaehner.github.io/photo.jpg", "jobTitle": "PhD student", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Buenos Aires"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Buenos Aires"}, "knowsAbout": ["Computational neuroscience", "Astrophysics", "Deep learning", "Simulation-based inference", "Interpretability", "AI safety"], "sameAs": ["https://github.com/nwaehner", "https://www.linkedin.com/in/nicolaswaehner/", "https://scholar.google.com/citations?user=uIChSD8AAAAJ"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -148,14 +148,6 @@
   .tabbed .panel + .panel { margin-top: 0; padding-top: 0; border-top: 0; }
   .tabbed .panel[hidden] { display: none; }
   .tabbed #papers h2, .tabbed #projects h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  /* the newest item stands out from the rest */
-  #news .rows > li:first-child {
-    border-left: 3px solid var(--signal);
-    padding: 0.125rem 0 0.125rem 1rem;
-    margin-bottom: 1.5rem;
-  }
-  #news .rows > li:first-child .what { font-size: 1.0625rem; }
-  #news .rows > li:first-child .more { color: var(--ink); }
   .empty { color: var(--quiet); margin: 0; }
   ul.rows { list-style: none; margin: 0; padding: 0; }
   ul.rows > li {
@@ -176,6 +168,8 @@
   .papers .authors, .papers .venue { color: var(--quiet); }
   .papers .authors strong { color: var(--ink); font-weight: 500; }
   .papers .go { display: flex; gap: 1rem; margin-top: 0.5rem; }
+  .paper-link { display: inline-flex; align-items: center; gap: 0.3rem; }
+  .paper-link svg { width: 1.125rem; height: 1.125rem; margin-left: -0.2rem; }
   .projects {
     list-style: none;
     margin: 0;
@@ -225,6 +219,7 @@
       <li><a href="mailto:nicolaswaehner@gmail.com">Email</a></li>
       <li><a href="https://github.com/nwaehner">GitHub</a></li>
       <li><a href="https://www.linkedin.com/in/nicolaswaehner/">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=uIChSD8AAAAJ">Google Scholar</a></li>
       <li><a href="cv.pdf">CV (PDF)</a></li>
     </ul>
   </header>
@@ -250,12 +245,11 @@
     <ul class="rows">
       <li>
         <span class="what">New paper — Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres</span><span class="when">Oct 2026</span>
-        <p class="more">First-author paper at the NeurIPS 2026 <a href="https://ml4physicalsciences.github.io/2026/">ML4PS workshop</a>, with Carolina Cuesta-Lazaro, Daniel Muthukrishna, Ana Glidden and Cecilia Garraffo.</p>
+        <p class="more">NeurIPS 2026 ML4PS workshop.</p>
       </li>
       <li>
         <span class="what">New paper — The Platonic Brain: Representational Convergence in EEG Foundation Models</span><span class="when">Oct 2026</span>
-        <p class="more won"><span aria-hidden="true">🏆</span> Awarded a Spotlight Talk at the <a href="https://brainbodyfm-workshop.github.io/">Foundation Models for the Brain and Body workshop</a></p>
-        <p class="more">First-author paper at a NeurIPS 2026 workshop, with Enzo Tagliazucchi, Jacobo Sitt, Demian Wassermann, Giovanni Franco Gabriel Marraffini and Trinidad Borrell. <a href="https://arxiv.org/abs/2611.05097">arXiv</a>.</p>
+        <p class="more won"><span aria-hidden="true">🏆</span> Awarded a Spotlight Talk at the NeurIPS 2026 Brain and Body workshop.</p>
       </li>
       <li>
         <span class="what">Summer research program at the Center for Astrophysics | Harvard &amp; Smithsonian</span><span class="when">Jun 2026</span>
@@ -286,6 +280,7 @@
         <h3>The Platonic Brain: Representational Convergence in EEG Foundation Models</h3>
         <p class="authors"><strong>Nicolas Waehner</strong>, Enzo Tagliazucchi, Jacobo Sitt, Demian Wassermann, Giovanni Marraffini, Trinidad Borrell</p>
         <p class="venue"><a href="https://brainbodyfm-workshop.github.io/">NeurIPS 2026 Workshop on Foundation Models for the Brain and Body</a></p>
+        <p class="go"><a class="paper-link" href="https://arxiv.org/abs/2611.05097"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>arXiv</a></p>
       </li>
       <li>
         <h3>Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres</h3>
